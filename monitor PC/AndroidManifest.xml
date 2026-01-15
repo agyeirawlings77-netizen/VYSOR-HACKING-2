@@ -1,0 +1,11 @@
+Desktop Monitor App (ATTACKER / MONITOR)
+
+Platform: Computer (Windows EXE)
+UI: JavaFX
+Network: TCP Sockets
+Permissions:
+- Internet: Allowed by OS
+- Network state: Allowed by OS
+- Tray icon: Allowed by OS
+
+No AndroidManifest.xml is required or used.
